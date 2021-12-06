@@ -23,6 +23,7 @@ pictures
 | ------------- | ------------- | ------------------------- |
 | id            | integer       | not null, PK              |
 | picture       | string        | not null                  |
+| userId        | integer       | not null FK               |
 | albumId       | integer       | not null  FK              |
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
