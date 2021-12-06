@@ -17,14 +17,13 @@ Albums
 | userId        | integer       | not null, FK              |
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
-* `topicId` references `topics` table
 
 pictures
 | Column name   | Data Type     | Details                   |
 | ------------- | ------------- | ------------------------- |
 | id            | integer       | not null, PK              |
 | picture       | string        | not null                  |
-| albumId       | integer       | not null                  |
+| albumId       | integer       | not null  FK              |
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
 * `AlbumId` references `album` table
