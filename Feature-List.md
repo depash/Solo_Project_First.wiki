@@ -6,6 +6,7 @@
 * User can post a picture
 * User can delete a picture
 * User can view pictures
+* User can Edit a Pictures Url
 ## 4. Albums 
 * User can make a album
 * User can delete a album
